@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="de-AT">
+<head>
+<!--head-->
+<title>Kontakt – Werklot</title>
+<meta name="description" content="Kontaktdaten und Kontaktformular der Werklot Software GmbH.">
+</head>
+<body>
+<!--header-->
+<main id="inhalt" class="wrap" tabindex="-1">
+<h1>Kontakt und Hilfe</h1>
+<p>Sie erreichen uns werktags von 9 bis 17 Uhr.</p>
+<address>
+  <p><strong>Werklot Software GmbH</strong><br>Beispielgasse 1/4<br>1040 Wien, Österreich</p>
+  <p>E-Mail: <a href="mailto:office@werklot.example">office@werklot.example</a><br>
+  Telefon: <a href="tel:+4310000000">+43 1 000 00 00</a></p>
+</address>
+
+<h2>Kontaktformular</h2>
+<p>Wir verwenden Ihre Angaben nur, um die Anfrage zu beantworten. Mehr in der <a href="./datenschutz.html#kontaktanfragen">Datenschutzerklärung</a>.</p>
+<form method="dialog" novalidate data-meldung="Danke, Ihre Angaben sind vollständig. Der Online-Versand ist noch nicht freigeschaltet, daher wurde nichts gesendet.">
+  <div class="fehlerliste" tabindex="-1" hidden><h3>Bitte prüfen Sie Ihre Eingaben</h3><ul></ul></div>
+    <label for="name">Name (Pflichtfeld)</label>
+    <input id="name" name="name" type="text" autocomplete="name" required aria-describedby="name-fehler">
+    <span class="fehler" id="name-fehler" data-text="Bitte geben Sie Ihren Namen ein."></span>
+    <label for="email">E-Mail-Adresse (Pflichtfeld)</label>
+    <input id="email" name="email" type="email" autocomplete="email" required aria-describedby="email-fehler">
+    <span class="fehler" id="email-fehler" data-text="Bitte geben Sie Ihre E-Mail-Adresse ein."></span>
+  <label for="nachricht">Nachricht (Pflichtfeld)</label>
+  <textarea id="nachricht" name="nachricht" rows="6" required aria-describedby="nachricht-fehler"></textarea>
+  <span class="fehler" id="nachricht-fehler" data-text="Bitte schreiben Sie eine Nachricht."></span>
+  <p><button class="knopf" type="submit">Anfrage absenden</button></p>
+  <p role="status"></p>
+</form>
+</main>
+<!--footer-->
+</body>
+</html>

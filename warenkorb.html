@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="de-AT">
+<head>
+<!--head-->
+<title>Warenkorb – Werklot ERP</title>
+<meta name="description" content="Auswahl prüfen und Bestellung abschließen.">
+</head>
+<body>
+<!--header-->
+<main id="inhalt" class="wrap" tabindex="-1">
+<h1>Warenkorb und Bestellung</h1>
+<p id="korb-leer" tabindex="-1">Ihr Warenkorb ist leer. <a href="./preise.html">Wählen Sie zuerst ein Paket.</a></p>
+<div id="korb" hidden>
+  <h2 id="korb-titel" tabindex="-1">Ihre Auswahl</h2>
+  <ul id="korb-liste" class="karten"></ul>
+  <p><a href="./preise.html">Weiteres Paket hinzufügen</a></p>
+  <div id="korb-summen" aria-live="polite"></div>
+
+  <h2>So kommt der Vertrag zustande</h2>
+  <p>Informationen nach §§ 9 bis 11 E-Commerce-Gesetz:</p>
+  <ul>
+    <li>Schritte: Pakete wählen, Auswahl prüfen, Firmendaten eingeben, „Zahlungspflichtig bestellen“ wählen. Der Vertrag entsteht erst mit unserer Auftragsbestätigung per E-Mail.</li>
+    <li>Eingabefehler können Sie bis zum Absenden in den Feldern auf dieser Seite korrigieren oder Pakete entfernen.</li>
+    <li>Den Vertragstext speichern wir und senden ihn mit der Auftragsbestätigung. Die <a href="./lizenz.html">Lizenzbedingungen</a> können Sie jederzeit speichern und drucken.</li>
+    <li>Vertragssprache ist Deutsch. Wir haben uns keinem Verhaltenskodex unterworfen.</li>
+  </ul>
+
+  <h2>Rechnungsdaten</h2>
+  <p>Wie wir Ihre Daten verarbeiten, steht in der <a href="./datenschutz.html">Datenschutzerklärung</a>.</p>
+  <form id="bestellung" method="dialog" novalidate data-meldung="Danke, Ihre Angaben sind vollständig. Die Online-Bestellung ist noch nicht freigeschaltet: Es wurde nichts gesendet und kein Vertrag geschlossen.">
+    <div class="fehlerliste" tabindex="-1" hidden><h3>Bitte prüfen Sie Ihre Eingaben</h3><ul></ul></div>
+    <label for="firma">Firma (Pflichtfeld)</label>
+    <input id="firma" name="firma" type="text" autocomplete="organization" required aria-describedby="firma-fehler">
+    <span class="fehler" id="firma-fehler" data-text="Bitte geben Sie den Firmennamen ein."></span>
+    <label for="uid">UID-Nummer (freiwillig)</label>
+    <input id="uid" name="uid" type="text" autocomplete="off">
+    <label for="person">Vor- und Nachname (Pflichtfeld)</label>
+    <input id="person" name="person" type="text" autocomplete="name" required aria-describedby="person-fehler">
+    <span class="fehler" id="person-fehler" data-text="Bitte geben Sie Ihren Namen ein."></span>
+    <label for="email">E-Mail-Adresse (Pflichtfeld)</label>
+    <input id="email" name="email" type="email" autocomplete="email" required aria-describedby="email-fehler">
+    <span class="fehler" id="email-fehler" data-text="Bitte geben Sie Ihre E-Mail-Adresse ein."></span>
+    <label for="anschrift">Straße und Hausnummer (Pflichtfeld)</label>
+    <input id="anschrift" name="anschrift" type="text" autocomplete="street-address" required aria-describedby="anschrift-fehler">
+    <span class="fehler" id="anschrift-fehler" data-text="Bitte geben Sie Straße und Hausnummer ein."></span>
+    <label for="ort">PLZ und Ort (Pflichtfeld)</label>
+    <input id="ort" name="ort" type="text" autocomplete="address-level2" required aria-describedby="ort-fehler">
+    <span class="fehler" id="ort-fehler" data-text="Bitte geben Sie PLZ und Ort ein."></span>
+    <label for="zahlart">Zahlungsart</label>
+    <select id="zahlart" name="zahlart"><option>Auf Rechnung</option><option>SEPA-Lastschrift</option></select>
+    <label class="haken" for="unternehmer"><input id="unternehmer" type="checkbox" required aria-describedby="unternehmer-fehler">Ich bestelle als Unternehmer im Sinn des § 1 KSchG. (Pflichtfeld)</label>
+    <span class="fehler" id="unternehmer-fehler" data-text="Bitte bestätigen Sie, dass Sie als Unternehmer bestellen."></span>
+    <label class="haken" for="agb"><input id="agb" type="checkbox" required aria-describedby="agb-fehler">Ich akzeptiere die Lizenzbedingungen. (Pflichtfeld)</label>
+    <span class="fehler" id="agb-fehler" data-text="Bitte akzeptieren Sie die Lizenzbedingungen."></span>
+    <p><button class="knopf" type="submit">Zahlungspflichtig bestellen</button></p>
+    <p role="status" tabindex="-1"></p>
+  </form>
+</div>
+</main>
+<!--footer-->
+</body>
+</html>
