@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="de-AT">
+<head>
+<!--head-->
+<title>Preise und Pakete – Werklot ERP</title>
+<meta name="description" content="Abonnement-Pakete Start, Betrieb und Werk.">
+</head>
+<body>
+<!--header-->
+<main id="inhalt" class="wrap" tabindex="-1">
+<h1>Pakete und Preise</h1>
+<p class="vorspann">Geschäftsmodell: Abonnement je Person. Monatlich oder jährlich, jeweils zum Ende des Zeitraums kündbar.</p>
+<p>Alle Preise gelten für Unternehmer und verstehen sich zuzüglich 20 % Umsatzsteuer. Es gelten die <a href="./lizenz.html">Lizenzbedingungen</a>.</p>
+<ul class="karten">
+  <li class="karte">
+    <h2>Start</h2>
+    <p class="preis">29 €</p>
+    <p>je Person und Monat, exkl. 20 % USt.</p>
+    <ul><li>Kunden und Angebote</li><li>Rechnungen</li><li>E-Mail-Hilfe</li></ul>
+    <form data-paket="start" method="dialog">
+      <label for="n-start">Anzahl Personen (Paket Start)</label>
+      <input id="n-start" name="nutzer" type="number" min="1" max="250" value="5" inputmode="numeric">
+      <label for="i-start">Zahlung (Paket Start)</label>
+      <select id="i-start" name="intervall">
+        <option value="monat">monatlich</option>
+        <option value="jahr">jährlich (10 Monate zahlen, 12 nutzen)</option>
+      </select>
+      <p><button class="knopf" type="submit">Start in den Warenkorb</button></p>
+      <p role="status"></p>
+    </form>
+  </li>
+  <li class="karte">
+    <h2>Betrieb</h2>
+    <p class="preis">49 €</p>
+    <p>je Person und Monat, exkl. 20 % USt.</p>
+    <ul><li>Alles aus Start</li><li>Lager und Einkauf</li><li>Bestellvorschläge</li></ul>
+    <form data-paket="betrieb" method="dialog">
+      <label for="n-betrieb">Anzahl Personen (Paket Betrieb)</label>
+      <input id="n-betrieb" name="nutzer" type="number" min="1" max="250" value="5" inputmode="numeric">
+      <label for="i-betrieb">Zahlung (Paket Betrieb)</label>
+      <select id="i-betrieb" name="intervall">
+        <option value="monat">monatlich</option>
+        <option value="jahr">jährlich (10 Monate zahlen, 12 nutzen)</option>
+      </select>
+      <p><button class="knopf" type="submit">Betrieb in den Warenkorb</button></p>
+      <p role="status"></p>
+    </form>
+  </li>
+  <li class="karte">
+    <h2>Werk</h2>
+    <p class="preis">79 €</p>
+    <p>je Person und Monat, exkl. 20 % USt.</p>
+    <ul><li>Alles aus Betrieb</li><li>Aufträge, Zeiten, Berichte</li><li>Scanner-App und 2 Stunden Online-Schulung pro Jahr</li></ul>
+    <form data-paket="werk" method="dialog">
+      <label for="n-werk">Anzahl Personen (Paket Werk)</label>
+      <input id="n-werk" name="nutzer" type="number" min="1" max="250" value="5" inputmode="numeric">
+      <label for="i-werk">Zahlung (Paket Werk)</label>
+      <select id="i-werk" name="intervall">
+        <option value="monat">monatlich</option>
+        <option value="jahr">jährlich (10 Monate zahlen, 12 nutzen)</option>
+      </select>
+      <p><button class="knopf" type="submit">Werk in den Warenkorb</button></p>
+      <p role="status"></p>
+    </form>
+  </li>
+</ul>
+<p><a href="./warenkorb.html">Warenkorb prüfen und Bestellung abschließen</a></p>
+</main>
+<!--footer-->
+</body>
+</html>
